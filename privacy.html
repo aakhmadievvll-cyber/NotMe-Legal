@@ -5,7 +5,7 @@
 <section class="card">
 <h1>Privacy Policy</h1>
 
-<p><strong>Effective date: November 22, 2026.</strong></p>
+<p><strong>Effective date: November 28, 2026.</strong></p>
 
 <p>This policy covers the iOS app <strong>Game Night: Group Party Games</strong>, published in Russian as «Посиделки» (until version 1.4: Not Me! / «Не Я!»). Bundle id <code>com.alba.SpyBest</code>, iPhone and iPad, iOS 26.0 or later. It describes version 1.2 and later; versions 1.0 and 1.1 contain no network code at all, so everything below about AI themes and AI questions does not apply to them, and versions before 1.8 send no usage statistics. The app is published by Akhmadiev Albert IE, an individual entrepreneur registered in the Republic of Armenia; "we" on this page means that developer. A Russian version of this page is at <a href="privacy-ru.html">privacy-ru.html</a>.</p>
 
@@ -14,7 +14,7 @@
 <ul>
 <li>All 35 games are free and work fully offline, including in Airplane Mode. No game ever waits for the internet: the anonymous usage statistics described below wait on your device until a connection is available.</li>
 <li>The quiz games — Guesstimate, Rarest Answer and Top Answers — and Draw the Trend work offline too, including with questions and charts made by AI: whatever you type in them is checked on your device and never leaves it, and your records are stored only on your device.</li>
-<li>15 built-in packs — one for every kind of game — are always free; the other built-in packs come with the Game Night Plus subscription. Whether a pack is unlocked is decided on your device from App Store data, without contacting our server.</li>
+<li>26 built-in packs are always free: one for each of the 16 kinds of game, plus ten word mixes; the other built-in packs come with the Game Night Plus subscription. Whether a pack is unlocked is decided on your device from App Store data, without contacting our server.</li>
 <li>There is no account, no sign-up, no login and no profile.</li>
 <li>There are no ads, no ad SDK, no crash reporting and no tracking. Nothing is sold, and nothing is used for advertising.</li>
 <li>Since version 1.8 the app sends <strong>anonymous usage statistics</strong> to PostHog, a product-analytics service (PostHog Inc.; PostHog Cloud EU, servers in Frankfurt, Germany): which games are played, with how many players, whether they are finished or where they were left, how the subscription screen and purchases go, and how creating with AI goes — together with device details such as the model and iOS version and a random install id. They never contain player or team names, anything you type, the titles or cards of your own packs and of what you made with AI, or any Apple identifier. They are on by default; you can switch them off in Settings with the "Anonymous statistics" switch. PostHog's library is the only third-party SDK in the app.</li>
@@ -38,6 +38,8 @@
 <li>show 18+ packs on or off;</li>
 <li>the ids of the last 6 game modes you played, so the app remembers what you played last;</li>
 <li>the player names you typed for the last game, to fill in the next one;</li>
+<li>since version 3.0, the tournament: the last roster you set up (player names, their mascots and the seating order), the format, the teams with their names, the games picked and the length; the current or last tournament — its schedule, who played whom in each round, the points of every game, and when it was started, finished and last updated; and whether the tournament's explainer has been shown. Only the last tournament is kept: there is no archive of past tournaments, and a new one replaces it;</li>
+<li>during a holiday, whether its decorations are on (a switch such as "New Year decorations") and, if you opened the New Year event's link in the two weeks before 1 December, the year for which the holiday was switched on early on this device;</li>
 <li>the table you last picked on the Play screen — how many players, and Compete or Together — with the time you picked it, so it is still set if you reopen the app within 12 hours;</li>
 <li>your best scores in Mind Meld, Scale It!, Draw the Trend, Eyeball It and the three quiz games, and the last questions and objects dealt on this device (for each quiz, the last 150), so the next game starts with ones nobody has seen yet. Only scores and card ids are kept, never the answers anyone typed;</li>
 <li>how many games have been started on this device — just a number — so that the AI offer never appears after the very first game;</li>
@@ -49,7 +51,7 @@
 <li>while an AI theme or AI questions are being created: the description, the language, what is being made and a random request id, so that an interrupted generation can be finished. This record is removed once the result is saved, and it is not used after 72 hours.</li>
 </ul>
 
-<p>Apart from the player names you type yourself, none of these contain a name, e-mail address, phone number, device identifier or advertising identifier. Player names never leave the device.</p>
+<p>Apart from the player and team names you type yourself, none of these contain a name, e-mail address, phone number, device identifier or advertising identifier. Player and team names, in the tournament too, never leave the device.</p>
 
 <p><strong>Anonymous statistics.</strong> PostHog's library keeps, in the app's own storage, the random install id it created and a queue of events that have not been sent yet (see "Anonymous usage statistics" below).</p>
 
@@ -110,12 +112,13 @@
 
 <ul>
 <li><strong>Games:</strong> which game was opened, set up, started, finished or left, its family, and where you opened it from (the Play screen, recent games or search) with the table filter you picked; the number of players or teams; the packs chosen — the ids of built-in packs, and for packs you wrote yourself or made with AI only the words "custom" or "ai"; whether the game reached its end and, if not, at which step it was left; how long it lasted; and how many games had been started on the device before.</li>
+<li><strong>Tournament (since version 3.0):</strong> that the tournament's explainer was closed or skipped, where it was opened (on the first visit or from the tab), how many of its scenes were seen and how many seconds it was open; a tournament's start — the number of players, the format, the number of teams, the set of games (its id, such as "Quick hits"), how many games and rounds it has, its estimated length, whether it is a rematch and whether a holiday is on; a round's end — the round number, the game's id, how the table was split (everyone at once, duels, random or fixed teams), how many games the round had, whether any was replayed or skipped, how long the round took and whether it was the final; a tournament's end — again the number of players, the format and the set of games, how many of the planned rounds were played, how many were skipped, how long it took, whether it was finished and whether the win was shared. The tournament's games are counted like any other game, marked as started by the tournament. These events carry no player or team names, no mascots, no individual's points and no seats.</li>
 <li><strong>Game Night Plus:</strong> when the subscription screen is shown and closed, where it was opened from and whether the App Store prices loaded; when a locked pack is tapped and when the offer after a game is shown; when a purchase starts, completes, fails or is cancelled, with the plan, its App Store price and currency and, for a failure, a short error code; and the result of "Restore purchases".</li>
 <li><strong>Creating with AI:</strong> when the studio opens and from where, what is being made (a theme, Guesstimate questions, answer lists or charts), whether it was a free try, and whether a generation succeeded or, if not, a short error code.</li>
 <li><strong>With every event:</strong> the app language, the country of your App Store, whether Plus is active, which visit this is, the app version and build, the iOS version, the device model and type (iPhone or iPad), the language and region settings, the time zone, the screen size, whether the connection is Wi-Fi or cellular, a session id and the random install id. PostHog's library also records when the app is installed, updated, opened and sent to the background.</li>
 </ul>
 
-<p><strong>What is never sent:</strong> player or team names; anything you type — descriptions for AI, the titles and cards of your own packs, quiz answers, search text; the titles and contents of your own packs and of themes and questions made with AI; anything an AI generated; Apple's purchase proofs and identifiers, and our server's keyed hashes of them; the advertising identifier, which the app never reads; your contacts or location.</p>
+<p><strong>What is never sent:</strong> player or team names, in the tournament too; anything you type — descriptions for AI, the titles and cards of your own packs, quiz answers, search text; the titles and contents of your own packs and of themes and questions made with AI; anything an AI generated; Apple's purchase proofs and identifiers, and our server's keyed hashes of them; the advertising identifier, which the app never reads; your contacts or location.</p>
 
 <p><strong>The install id.</strong> A random id that PostHog's library creates the first time the app runs and keeps in the app's storage. It is not derived from your device or your Apple Account, and we never link it to a name, an e-mail address, an Apple identifier or our server's records. The app never identifies anyone in PostHog, so PostHog keeps no person profiles: events are only counted per install id. Reinstalling the app, or switching statistics off, starts a new id.</p>
 
@@ -181,6 +184,8 @@
 
 <p>If a future version of the app changes what it stores or what it sends, this page is updated before that version ships, and the effective date at the top changes with it.</p>
 
+<p><strong>Revision of November 28, 2026 (version 3.0).</strong> A new Tournament tab: the roster with player names and mascots, the teams with their names, the games picked and the tournament itself — its schedule, who played whom, the points of each round and when it started and finished — are kept only on the device, and only the last tournament. Names and team names never leave it. The anonymous usage statistics gain four tournament events — explainer closed, tournament started, round played, tournament finished — with counts and ids only (how many players, the format, the set of games, the round number, which game), never names; the tournament's games are counted like any other game, marked as started by the tournament. The New Year holiday (1 December to 14 January by the device's date) collects nothing and contacts no server; the device keeps only the "New Year decorations" switch and, if you opened the event's link in the two weeks before 1 December, the year for which the holiday was switched on early. No new type of data is collected.</p>
+
 <p><strong>Revision of November 22, 2026 (version 2.9).</strong> A new game, Eyeball It: its records are kept only on the device, like the quizzes' — points or the number of fields played, never the numbers anyone typed. Those numbers are not stored and never leave the device; the anonymous usage statistics count the game like any other, with no new event or detail. It uses no AI and never contacts our server. The summary now gives the right number of games, 35. No new type of data is collected.</p>
 
 <p><strong>Revision of November 22, 2026 (version 2.8).</strong> A new game, Draw the Trend: its records and the charts recently dealt on the device are kept only on the device, like the quizzes'. Creating with AI can now also make charts for it: the description goes to our server and to the same AI providers, on the same terms and under the same agreement as a description for questions, and our server keeps finished charts for up to 72 hours, like questions. No new type of data is collected.</p>
@@ -196,4 +201,4 @@
 <h2>Contact</h2>
 
 <p>Privacy questions and requests go to <a href="mailto:InnoAppDesign@yandex.com">InnoAppDesign@yandex.com</a>. You can also use the <a href="https://forms.gle/f4DUfvcd97iUuqW68">support form</a> or open an issue on <a href="https://github.com/aakhmadievvll-cyber/NotMe-Legal/issues">GitHub</a> (GitHub issues are public — keep personal information out of them). See also <a href="support.html">support.html</a> and <a href="terms.html">terms.html</a>.</p>
-</section><footer>Game Night legal pages. Last updated: November 22, 2026.</footer></main></body></html>
+</section><footer>Game Night legal pages. Last updated: November 28, 2026.</footer></main></body></html>
