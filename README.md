@@ -1,21 +1,19 @@
 # Game Night — Legal & Support
 
 Public legal and support pages for **Game Night: Group Party Games** («Посиделки»), a free
-offline pass-and-play party game for iPhone and iPad, with optional AI themes by
-subscription (Посиделки Плюс / Game Night Plus) since version 1.2. Since version 1.3 the
-subscription also opens the premium bundled packs; 15 packs, one for every kind of game,
-stay free, so every game is playable for free. Version 1.6 adds three quiz games built on
-public data; their sources and dataset licences are credited in the app and in the Terms.
-Version 1.7 lets the subscription (and one free set per Apple Account) create questions
-for those quiz games with AI; their numbers and popularity are labelled as the AI's estimate.
-Version 1.8 adds anonymous usage statistics (PostHog, EU cloud in Frankfurt; an off switch in
-Settings) and shows the Game Night Plus screen once by itself, on the second visit.
+pass-and-play party game for iPhone and iPad. The pages are up to date for version 3.3.
 
-The games have no accounts and no ads, and they play offline. The only feature that needs the
-internet is the optional AI generator (themes since 1.2, quiz questions since 1.7); since 1.8
-the app also sends anonymous usage statistics to PostHog, which never contain names, typed
-text or Apple identifiers. The privacy policy describes exactly what each of them sends and
-keeps — these pages are not a generic template.
+All 35 games are free and play offline. There are no accounts and no ads. 26 of the 378
+built-in packs are always free. The others come with the optional subscription Game Night
+Plus («Посиделки Плюс»): Lite opens every premium pack, and Pro adds creating with AI. In the
+Russian and mainland China App Stores every pack is free. One AI theme and one set of AI
+questions are free for each Apple Account.
+
+The games never need the internet. Creating with AI, sending feedback (since version 3.3) and
+buying the subscription do. The app also sends anonymous usage statistics to PostHog (EU cloud
+in Frankfurt; an off switch in Settings). They never contain names, typed text or Apple
+identifiers. The privacy policy describes exactly what the app sends and what is kept — these
+pages are not a generic template. What changed in each version is in the store compliance notes.
 
 ## Live pages
 
@@ -41,13 +39,14 @@ English:
 | Bundle ID | `com.alba.SpyBest` |
 | Apple ID | `6762642879` |
 | Platform | iOS 26.0+, iPhone and iPad |
-| Price | Free; optional auto-renewable subscription Game Night Plus (premium packs, AI themes and AI questions); no ads |
+| Price | Free; optional auto-renewable subscription Game Night Plus (Lite: premium packs; Pro: premium packs and creating with AI); no ads |
 | Age rating | 16+ |
 | Developer | Akhmadiev Albert IE |
 
 ## Editing
 
 Plain static HTML served by GitHub Pages from `main` at the repository root. Edit the
-`.html` files directly; `styles.css` holds the shared styling. Keep the English and
-Russian pages in step — a difference between them is a compliance problem, not a
-translation nuance.
+`.html` files directly, except `privacy.html` and `privacy-ru.html`: these two are generated
+from the policy text in the app's own repository, so change that text and build them again.
+`styles.css` holds the shared styling. Keep the English and Russian pages in step — a
+difference between them is a compliance problem, not a translation nuance.

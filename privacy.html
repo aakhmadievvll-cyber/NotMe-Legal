@@ -18,7 +18,7 @@
 <li>There is no account, no sign-up, no login and no profile.</li>
 <li>There are no ads, no ad SDK, no crash reporting and no tracking. Nothing is sold, and nothing is used for advertising.</li>
 <li>Since version 1.8 the app sends <strong>anonymous usage statistics</strong> to PostHog, a product-analytics service (PostHog Inc.; PostHog Cloud EU, servers in Frankfurt, Germany): which games are played, with how many players, whether they are finished or where they were left, how the subscription screen and purchases go, and how creating with AI goes — together with device details such as the model and iOS version and a random install id. They never contain player or team names, anything you type, the titles or cards of your own packs and of what you made with AI, or any Apple identifier. They are on by default; you can switch them off in Settings with the "Anonymous statistics" switch. PostHog's library is the only third-party SDK in the app.</li>
-<li><strong>Creating with AI</strong> is optional, and it is the only feature that needs the internet: card themes and, since version 1.7, questions for the quiz games Guesstimate, Top Answers and Rarest Answer, and since version 2.8 charts for Draw the Trend. It comes with premium packs in the <strong>Посиделки Плюс / Game Night Plus</strong> subscription; one theme and one set of questions per Apple Account are free. If you never open the screens for creating with AI and never send us a message, the app never contacts our server.</li>
+<li><strong>Creating with AI</strong> is optional and needs the internet: card themes and, since version 1.7, questions for the quiz games Guesstimate, Top Answers and Rarest Answer, and since version 2.8 charts for Draw the Trend. It comes with premium packs in the <strong>Посиделки Плюс / Game Night Plus</strong> subscription; one theme and one set of questions per Apple Account are free. If you never open the screens for creating with AI and never send us a message, the app never contacts our server.</li>
 <li>When you create an AI theme or AI questions, your description is sent to our server and from there to an AI provider — Anthropic (Claude API, USA) or Google (Gemini API, USA). A description for questions goes to both at once: Anthropic's Claude makes the questions, and Google's Gemini stands by in case Claude fails; themes are made by Gemini. In versions up to and including 2.5 the recipients stay as they were: Google (Gemini API, USA), and for themes OpenAI (USA) as a fallback if Gemini is unavailable. Only to create what you asked for. Apple-signed proof of your download or subscription and your IP address reach our server with the request.</li>
 <li>Our server does not keep your description, your name, your e-mail address or your Apple Account ID; the exception is a contact you put in a feedback message yourself (30 days). It keeps keyed hashes of Apple transaction identifiers (with separate records for the free theme and the free set of questions), a record of each recent generation for the fair-use limits, the finished theme or question set for 72 hours (its title and content can repeat words from your description), and short technical logs that never contain your description.</li>
 <li>The themes and questions you made with AI, the packs you write yourself and your settings are stored on your device.</li>
@@ -54,6 +54,8 @@
 </ul>
 
 <p>Apart from the player and team names and an unsent feedback message, which you type yourself, none of these contain a name, e-mail address, phone number, device identifier or advertising identifier. Player and team names, in the tournament too, never leave the device.</p>
+
+<p><strong>Bunker matches.</strong> The current match and the last 20 finished ones, with the players' names, and the catastrophes the AI made up are kept in the app's files and are not included in backups.</p>
 
 <p><strong>Anonymous statistics.</strong> PostHog's library keeps, in the app's own storage, the random install id it created and a queue of events that have not been sent yet (see "Anonymous usage statistics" below).</p>
 
@@ -159,9 +161,18 @@
 <li>They are never stored and never transmitted.</li>
 </ul>
 
+<h2>The camera on iPhone Duo</h2>
+
+<p>The camera is used only on an open iPhone Duo, and only in Alias, its variants and The Hat: while a player explains words, the outer display shows the table the clock (the "Timer on the back" setting). iOS asks for your permission first, and the game works the same without it.</p>
+
+<ul>
+<li>The camera runs during a turn and takes one photo when the turn ends.</li>
+<li>Photos stay in memory only until that game is over. The app does not save them or send them anywhere; they leave the app only if you share them.</li>
+</ul>
+
 <h2>What the app does not access</h2>
 
-<p>The app does not use the camera, the microphone, your photos, your contacts, your location or any health data. It does not track you across apps or websites and has no advertising identifier.</p>
+<p>The app does not use the microphone, your photo library, your contacts, your location or any health data. It does not track you across apps or websites and has no advertising identifier.</p>
 
 <h2>Who receives data</h2>
 
@@ -199,7 +210,7 @@
 
 <p>If a future version of the app changes what it stores or what it sends, this page is updated before that version ships, and the effective date at the top changes with it.</p>
 
-<p><strong>Revision of December 4, 2026 (version 3.3).</strong> A new Feedback section: a message you chose to send reaches our server (30 days) and the developer in Telegram; a contact for a reply is optional.</p>
+<p><strong>Revision of December 4, 2026 (version 3.3).</strong> A new Feedback section: a message you chose to send reaches our server (30 days) and the developer in Telegram; a contact for a reply is optional. This revision also describes what the app already did: the camera on iPhone Duo (since version 2.5) and the Bunker matches kept on the device.</p>
 
 <p><strong>Revision of November 28, 2026 (version 3.0).</strong> A new Tournament tab: the roster with player names and mascots, the teams with their names, the games picked and the tournament itself — its schedule, who played whom, the points of each round and when it started and finished — are kept only on the device, and only the last tournament. Names and team names never leave it. The anonymous usage statistics gain four tournament events — explainer closed, tournament started, round played, tournament finished — with counts and ids only (how many players, the format, the set of games, the round number, which game), never names; the tournament's games are counted like any other game, marked as started by the tournament. The New Year holiday (1 December to 14 January by the device's date) collects nothing and contacts no server; the device keeps only the "New Year decorations" switch and, if you opened the event's link in the two weeks before 1 December, the year for which the holiday was switched on early. No new type of data is collected.</p>
 
