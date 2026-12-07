@@ -1,9 +1,9 @@
 # Game Night — Legal & Support
 
 Public legal and support pages for **Game Night: Group Party Games** («Посиделки»), a free
-pass-and-play party game for iPhone and iPad. The pages are up to date for version 3.3.
+pass-and-play party game for iPhone and iPad. The pages are up to date for version 3.5.
 
-All 35 games are free and play offline. There are no accounts and no ads. 26 of the 378
+All 36 games are free and play offline. There are no accounts and no ads. 28 of the 442
 built-in packs are always free. The others come with the optional subscription Game Night
 Plus («Посиделки Плюс»): Lite opens every premium pack, and Pro adds creating with AI. In the
 Russian and mainland China App Stores every pack is free. One AI theme and one set of AI
